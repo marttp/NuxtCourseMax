@@ -16,6 +16,6 @@
     "nuxt": "^4.6.4"
   },
   "devDependencies": {
-    "cross-env": "^5.0.1"
+    "cross-env": "^5.2.1"
   }
 }
